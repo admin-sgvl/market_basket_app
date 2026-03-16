@@ -34,3 +34,7 @@ To get the most out of this tool, focus on these three values:
 1. **Install dependencies**:
    ```bash
    pip install -r requirements.txt
+
+### Developed by: SG Venture Consulting's Data Science Team
+
+### Principal Consultant: Patrick Oh
